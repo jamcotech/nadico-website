@@ -13,7 +13,7 @@ export default function SchoolSavingsCalculator({ onOpenZoom, showExploreLink = 
     if (onOpenZoom) {
       onOpenZoom();
     } else {
-      const msg = `Hello NadiCo Technologies! I used your School ERP Savings Calculator for ${studentSlider} students. I would like to book a 15-Minute Free Live Zoom Demo.`;
+      const msg = `Hello JAMCO Technologies! I used your School ERP Savings Calculator for ${studentSlider} students. I would like to book a 15-Minute Free Live Zoom Demo.`;
       window.open(`https://wa.me/923337221552?text=${encodeURIComponent(msg)}`, '_blank');
     }
   };
@@ -156,7 +156,7 @@ export default function SchoolSavingsCalculator({ onOpenZoom, showExploreLink = 
               <span>Book 15-Min Zoom Demo</span>
             </button>
             <a
-              href={`https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20used%20your%20Savings%20Calculator%20for%20${studentSlider}%20students.%20I%20want%20to%20get%20a%20detailed%20quotation.`}
+              href={`https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20used%20your%20Savings%20Calculator%20for%20${studentSlider}%20students.%20I%20want%20to%20get%20a%20detailed%20quotation.`}
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-all flex items-center justify-center shrink-0"

@@ -4,7 +4,7 @@ import HeroSection from '../components/HeroSection.jsx';
 import ClientMarquee from '../components/ClientMarquee.jsx';
 import ErpSolutions from '../components/ErpSolutions.jsx';
 import WebAndMarketing from '../components/WebAndMarketing.jsx';
-import WhyNadico from '../components/WhyNadico.jsx';
+import WhyJamco from '../components/WhyJamco.jsx';
 import ContactSection from '../components/ContactSection.jsx';
 import Footer from '../components/Footer.jsx';
 import FloatingWhatsApp from '../components/FloatingWhatsApp.jsx';
@@ -32,7 +32,7 @@ export default function HomePage() {
         <ClientMarquee />
         <ErpSolutions />
         <WebAndMarketing />
-        <WhyNadico />
+        <WhyJamco />
         <ContactSection />
       </main>
       <Footer />

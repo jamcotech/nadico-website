@@ -1,4 +1,4 @@
-# NadiCo Technologies - React Application
+# JAMCO Technologies - React Application
 
 A modern, high-performance corporate web platform built with **React**, **Vite**, **Tailwind CSS**, and **React Router DOM**.
 
@@ -37,7 +37,7 @@ npm run preview
     - `ClientMarquee.jsx`: Seamless continuous client trust marquee (Beaconhouse, Grace Valley, AGU, Zawwar Academy).
     - `ErpSolutions.jsx`: Enterprise ERP solutions (School ERP, Hospital HMS, Retail POS & Inventory).
     - `WebAndMarketing.jsx`: Bespoke web engineering and high-ROI digital marketing showcase.
-    - `WhyNadico.jsx`: Corporate advantages and institutional trust factors.
+    - `WhyJamco.jsx`: Corporate advantages and institutional trust factors.
     - `ContactSection.jsx`: Demo request & consultation form with direct WhatsApp redirection.
     - `Footer.jsx`: Full-width edge-to-edge footer with branding, system links, and contact information.
     - `FloatingWhatsApp.jsx`: Floating quick-contact WhatsApp action button.

@@ -27,44 +27,44 @@ export default function ClientMarquee() {
           
           {/* Set 1 */}
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/beaconhouse.png" alt="Beaconhouse School System" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/beaconhouse.png" alt="Beaconhouse School System" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/grace-valley.webp" alt="Grace Valley School" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/grace-valley.webp" alt="Grace Valley School" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/agu.webp" alt="AGU Educational Group" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/agu.webp" alt="AGU Educational Group" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/zawwar.webp" alt="Zawwar Educational Complex" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/zawwar.webp" alt="Zawwar Educational Complex" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
 
           {/* Set 2 (Seamless loop transition) */}
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/beaconhouse.png" alt="Beaconhouse School System" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/beaconhouse.png" alt="Beaconhouse School System" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/grace-valley.webp" alt="Grace Valley School" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/grace-valley.webp" alt="Grace Valley School" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/agu.webp" alt="AGU Educational Group" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/agu.webp" alt="AGU Educational Group" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/zawwar.webp" alt="Zawwar Educational Complex" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/zawwar.webp" alt="Zawwar Educational Complex" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
 
           {/* Set 3 (Buffer for complete continuous loop) */}
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/beaconhouse.png" alt="Beaconhouse School System" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/beaconhouse.png" alt="Beaconhouse School System" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/grace-valley.webp" alt="Grace Valley School" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/grace-valley.webp" alt="Grace Valley School" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/agu.webp" alt="AGU Educational Group" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/agu.webp" alt="AGU Educational Group" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
           <div className="flex items-center justify-center shrink-0 w-24 sm:w-36 md:w-44">
-            <img src="assets/zawwar.webp" alt="Zawwar Educational Complex" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
+            <img src="/assets/zawwar.webp" alt="Zawwar Educational Complex" className="h-9 sm:h-12 md:h-16 w-auto object-contain hover:scale-105 transition-transform" />
           </div>
 
         </div>

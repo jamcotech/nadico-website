@@ -6,10 +6,10 @@ import WhatsAppIcon from './WhatsAppIcon.jsx';
 const suites = ['school', 'hospital', 'inventory', 'web'];
 
 const laptopUrls = {
-  school: 'thereadlyerp.vercel.app/rehan • NadiCo ERP',
-  hospital: 'nadico-hms.cloud/clinical-ops • NadiCo HMS',
-  inventory: 'nadico-pos.store/terminal-checkout • NadiCo POS',
-  web: 'nadicotech.com/web-engineering • NadiCo Web Platform'
+  school: 'thereadlyerp.vercel.app/rehan • JAMCO ERP',
+  hospital: 'jamco-hms.cloud/clinical-ops • JAMCO HMS',
+  inventory: 'jamco-pos.store/terminal-checkout • JAMCO POS',
+  web: 'jamcotech.com/web-engineering • JAMCO Web Platform'
 };
 
 const schoolBreadcrumbs = {
@@ -221,7 +221,7 @@ export default function HeroSection() {
           <div id="heroSlide0" className={`hero-slide space-y-4 sm:space-y-5 transition-all duration-500 ${currentSlide === 0 ? 'opacity-100 block' : 'opacity-0 hidden'}`}>
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-tealSoft border border-brand-tealBorder text-brand-teal text-xs font-bold shadow-xs">
               <span className="w-2 h-2 rounded-full bg-brand-lime animate-pulse"></span>
-              <span>NadiCo ERP • FLAGSHIP SCHOOL PLATFORM (THE READLY)</span>
+              <span>JAMCO ERP • FLAGSHIP SCHOOL PLATFORM (THE READLY)</span>
               <ShieldCheck className="w-3.5 h-3.5 text-brand-limeDark" />
             </div>
 
@@ -235,19 +235,19 @@ export default function HeroSection() {
             />
 
             <div className="flex flex-row items-center justify-center gap-1.5 sm:gap-3.5 pt-2 w-full max-w-full">
-              <a href="/school-erp" className="flex-1 sm:flex-none px-2 sm:px-7 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-brand-teal hover:bg-brand-tealDark transition-all duration-200 shadow-button flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <Link to="/school-erp" className="flex-1 sm:flex-none px-2 sm:px-7 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-brand-teal hover:bg-brand-tealDark transition-all duration-200 shadow-button flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-brand-limeLight shrink-0" />
                 <span className="sm:hidden">School ERP</span>
                 <span className="hidden sm:inline">Explore School ERP Modules</span>
                 <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4 shrink-0 hidden md:inline" />
-              </a>
+              </Link>
               <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" className="flex-1 sm:flex-none px-2 sm:px-7 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 hover:border-brand-teal transition-all duration-200 shadow-sm flex items-center justify-center gap-1 sm:gap-2 group whitespace-nowrap">
                 <span className="w-2 h-2 rounded-full bg-brand-lime shrink-0"></span>
                 <span className="sm:hidden">Live Demo</span>
                 <span className="hidden sm:inline">View Live School Portal</span>
                 <ExternalLink className="w-3 h-3 sm:w-4 sm:h-4 text-slate-400 group-hover:text-brand-teal transition-transform shrink-0 hidden md:inline" />
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20NadiCo%20School%20ERP." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20JAMCO%20School%20ERP." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Consult on WhatsApp</span>
@@ -290,7 +290,7 @@ export default function HeroSection() {
                 <span className="sm:hidden">Book Demo</span>
                 <span className="hidden sm:inline">Request Clinical HMS Walkthrough</span>
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Hospital%20Management%20System." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Hospital%20Management%20System." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Consult on WhatsApp</span>
@@ -333,7 +333,7 @@ export default function HeroSection() {
                 <span className="sm:hidden">POS Demo</span>
                 <span className="hidden sm:inline">Request Retail POS Demo</span>
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20inquire%20about%20POS%20and%20Inventory%20System." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20inquire%20about%20POS%20and%20Inventory%20System." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Consult on WhatsApp</span>
@@ -376,7 +376,7 @@ export default function HeroSection() {
                 <span className="sm:hidden">Marketing</span>
                 <span className="hidden sm:inline">Digital Marketing & SEO</span>
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20discuss%20a%20new%20website%20project." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20discuss%20a%20new%20website%20project." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Start Web Consultation</span>
@@ -886,7 +886,7 @@ export default function HeroSection() {
 
 
                 {/* ========================================================= */}
-                {/* SUITE 2: HOSPITAL MANAGEMENT SYSTEM (NadiCo HMS) */}
+                {/* SUITE 2: HOSPITAL MANAGEMENT SYSTEM (JAMCO HMS) */}
                 {/* ========================================================= */}
                 <div id="viewHospitalHMS" className={`h-full flex flex-col justify-between overflow-hidden ${activeSuite === 'hospital' ? '' : 'hidden'}`}>
                   
@@ -898,7 +898,7 @@ export default function HeroSection() {
                           +
                         </div>
                         <div className="hidden sm:block">
-                          <div className="font-bold text-white text-[9px] sm:text-[11px] leading-tight">NadiCo HMS</div>
+                          <div className="font-bold text-white text-[9px] sm:text-[11px] leading-tight">JAMCO HMS</div>
                           <div className="text-[7px] text-sky-300 font-mono tracking-wider">CLINICAL SUITE</div>
                         </div>
                       </div>
@@ -1190,7 +1190,7 @@ export default function HeroSection() {
 
                   {/* Bottom Bar */}
                   <div className="bg-sky-950 text-white px-2 sm:px-3 py-0.5 flex items-center justify-between text-[6.5px] sm:text-[8px] shrink-0 font-mono border-t border-sky-900">
-                    <span className="text-sky-200">Product: NadiCo HMS Enterprise Suite • HIPAA Standards</span>
+                    <span className="text-sky-200">Product: JAMCO HMS Enterprise Suite • HIPAA Standards</span>
                     <span className="text-emerald-400 font-bold flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> CLINICAL SERVER SYNCED 100%</span>
                   </div>
 
@@ -1198,7 +1198,7 @@ export default function HeroSection() {
 
 
                 {/* ========================================================= */}
-                {/* SUITE 3: RETAIL INVENTORY & POS (NadiCo POS) */}
+                {/* SUITE 3: RETAIL INVENTORY & POS (JAMCO POS) */}
                 {/* ========================================================= */}
                 <div id="viewInventoryPOS" className={`h-full flex flex-col justify-between overflow-hidden ${activeSuite === 'inventory' ? '' : 'hidden'}`}>
                   
@@ -1210,7 +1210,7 @@ export default function HeroSection() {
                           POS
                         </div>
                         <div className="hidden sm:block">
-                          <div className="font-bold text-white text-[9px] sm:text-[11px] leading-tight">NadiCo POS</div>
+                          <div className="font-bold text-white text-[9px] sm:text-[11px] leading-tight">JAMCO POS</div>
                           <div className="text-[7px] text-emerald-400 font-mono tracking-wider">RETAIL ENTERPRISE</div>
                         </div>
                       </div>
@@ -1490,7 +1490,7 @@ export default function HeroSection() {
 
                   {/* Bottom Bar */}
                   <div className="bg-emerald-950 text-white px-2 sm:px-3 py-0.5 flex items-center justify-between text-[6.5px] sm:text-[8px] shrink-0 font-mono border-t border-emerald-900">
-                    <span className="text-emerald-300">Product: NadiCo POS Retail Edition • Cash Drawer Interfaced</span>
+                    <span className="text-emerald-300">Product: JAMCO POS Retail Edition • Cash Drawer Interfaced</span>
                     <span className="text-emerald-400 font-bold flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> TERMINAL RECONCILED 100%</span>
                   </div>
 
@@ -1509,7 +1509,7 @@ export default function HeroSection() {
                           DEV
                         </div>
                         <div className="hidden sm:block">
-                          <div className="font-bold text-white text-[9px] sm:text-[11px] leading-tight">NadiCo Web Labs</div>
+                          <div className="font-bold text-white text-[9px] sm:text-[11px] leading-tight">JAMCO Web Labs</div>
                           <div className="text-[7px] text-teal-400 font-mono tracking-wider">FULL-STACK & GROWTH</div>
                         </div>
                       </div>
@@ -1532,7 +1532,7 @@ export default function HeroSection() {
                         </div>
                         <div className="hidden sm:block text-left">
                           <div className="font-bold text-white text-[8.5px] leading-tight">Lead Architect</div>
-                          <div className="text-[6.5px] text-teal-400 font-mono">NadiCo Cloud</div>
+                          <div className="text-[6.5px] text-teal-400 font-mono">JAMCO Cloud</div>
                         </div>
                       </div>
                     </div>
@@ -1588,7 +1588,7 @@ export default function HeroSection() {
                       {/* Workspace Header */}
                       <div className="flex items-center justify-between pb-1 sm:pb-1.5 border-b border-slate-200 shrink-0">
                         <div className="flex items-center gap-1 text-[7.5px] sm:text-[9.5px]">
-                          <span className="font-bold text-slate-800">NadiCo Web Engine</span>
+                          <span className="font-bold text-slate-800">JAMCO Web Engine</span>
                           <span className="text-slate-400">/</span>
                           <span id="webBreadcrumbTitle" className="text-brand-teal font-semibold">{webBreadcrumbs[webSubTab]}</span>
                         </div>
@@ -1663,7 +1663,7 @@ export default function HeroSection() {
 
                             {/* Live Code Preview Snippet */}
                             <div className="p-1 sm:p-1.5 rounded bg-slate-950 font-mono text-[5.5px] sm:text-[7.5px] text-slate-300">
-                              <span className="text-teal-400">const</span> <span className="text-amber-300">enterpriseDeployment</span> = <span className="text-teal-400">await</span> nadico.<span className="text-sky-300">deploy</span>(&#123; <span className="text-slate-400">speed:</span> <span className="text-emerald-400">'99+'</span>, <span className="text-slate-400">seo:</span> <span className="text-emerald-400">'Rank-1'</span>, <span className="text-slate-400">security:</span> <span className="text-emerald-400">'Tier-4'</span> &#125;);
+                              <span className="text-teal-400">const</span> <span className="text-amber-300">enterpriseDeployment</span> = <span className="text-teal-400">await</span> jamco.<span className="text-sky-300">deploy</span>(&#123; <span className="text-slate-400">speed:</span> <span className="text-emerald-400">'99+'</span>, <span className="text-slate-400">seo:</span> <span className="text-emerald-400">'Rank-1'</span>, <span className="text-slate-400">security:</span> <span className="text-emerald-400">'Tier-4'</span> &#125;);
                             </div>
                           </div>
 
@@ -1728,7 +1728,7 @@ export default function HeroSection() {
 
                   {/* Bottom Bar */}
                   <div className="bg-slate-900 text-white px-2 sm:px-3 py-0.5 flex items-center justify-between text-[6.5px] sm:text-[8px] shrink-0 font-mono border-t border-slate-800">
-                    <span className="text-teal-300">NadiCo Web Platform • Continuous Integration & Deployment</span>
+                    <span className="text-teal-300">JAMCO Web Platform • Continuous Integration & Deployment</span>
                     <span className="text-emerald-400 font-bold flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> LIGHTHOUSE 99+ VERIFIED</span>
                   </div>
 
@@ -1994,7 +1994,7 @@ export default function HeroSection() {
                         <div className="w-4 h-4 rounded bg-emerald-700 text-white flex items-center justify-center font-bold text-[8px]">
                           POS
                         </div>
-                        <span className="text-[10px] font-bold text-slate-900">NadiCo Store</span>
+                        <span className="text-[10px] font-bold text-slate-900">JAMCO Store</span>
                       </div>
                       <span className="text-[8px] px-1 py-0.2 rounded-full bg-emerald-100 text-emerald-800 font-bold">Counter 1</span>
                     </div>
@@ -2072,7 +2072,7 @@ export default function HeroSection() {
                           NW
                         </div>
                         <div>
-                          <div className="font-bold text-slate-900 text-[10px] leading-tight">NadiCo Web Studio</div>
+                          <div className="font-bold text-slate-900 text-[10px] leading-tight">JAMCO Web Studio</div>
                           <div className="text-[7.5px] text-teal-600 font-medium">Digital Engineering</div>
                         </div>
                       </div>

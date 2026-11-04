@@ -12,32 +12,32 @@ const comparisonRows = [
   {
     feature: "Daily Administration & Records",
     legacy: "❌ Manual Registers: Tedious manual entry, risk of torn or misplaced physical registers",
-    nadico: "✓ NadiCo 1-Click System: 100% digital cloud lifecycle, instant student search, zero paperwork"
+    jamco: "✓ JAMCO 1-Click System: 100% digital cloud lifecycle, instant student search, zero paperwork"
   },
   {
     feature: "Parent Communication & Alerts",
     legacy: "❌ Expensive SMS Packages: High telco SMS bundle costs and frequent delivery failures",
-    nadico: "✓ Direct Free WhatsApp Alerts: Real-time fee reminders, attendance, and daily homework diary"
+    jamco: "✓ Direct Free WhatsApp Alerts: Real-time fee reminders, attendance, and daily homework diary"
   },
   {
     feature: "3-Part Bank Fee Challan System",
     legacy: "❌ Manual Paper Challans: Bank rejections, manual counter reconciliation, long parent queues",
-    nadico: "✓ Authentic 3-Part Bank Challans (Meezan, HBL, Allied): Barcodes & 1Link 1Bill digital payment"
+    jamco: "✓ Authentic 3-Part Bank Challans (Meezan, HBL, Allied): Barcodes & 1Link 1Bill digital payment"
   },
   {
     feature: "Examinations & Result Cards",
     legacy: "❌ Manual Marks Calculation: Staff takes weeks calculating grades with human grading errors",
-    nadico: "✓ Dynamic BISE & Cambridge CAIE Engine: Automated rank positions & printable result cards in 1 click"
+    jamco: "✓ Dynamic BISE & Cambridge CAIE Engine: Automated rank positions & printable result cards in 1 click"
   },
   {
     feature: "Owner Financial Transparency",
     legacy: "❌ Accountant Dependency: Owner waits until month-end without knowing actual cash and bank balance",
-    nadico: "✓ Auto Daily Balance Sheet: Real-time cash & bank closing, plus 6:00 PM WhatsApp executive digest"
+    jamco: "✓ Auto Daily Balance Sheet: Real-time cash & bank closing, plus 6:00 PM WhatsApp executive digest"
   },
   {
     feature: "Security & Cloud Backups",
     legacy: "❌ Single Office PC Crash Risk: Hardware damage, virus, or ransomware wipes years of school data",
-    nadico: "✓ Two-Factor Authentication (2FA), 256-bit SSL, and automated daily multi-region cloud snapshots"
+    jamco: "✓ Two-Factor Authentication (2FA), 256-bit SSL, and automated daily multi-region cloud snapshots"
   }
 ];
 
@@ -51,7 +51,7 @@ function ComparisonTypewriterTable() {
     // Reset cells
     comparisonRows.forEach((_, i) => {
       const legEl = document.getElementById(`reactCellLegacy${i}`);
-      const nadEl = document.getElementById(`reactCellNadico${i}`);
+      const nadEl = document.getElementById(`reactCellJamco${i}`);
       const rowEl = document.getElementById(`reactCompRow${i}`);
       if (legEl) legEl.innerHTML = '<span class="text-slate-300 italic text-[11px]">...</span>';
       if (nadEl) nadEl.innerHTML = '<span class="text-slate-300 italic text-[11px]">...</span>';
@@ -66,7 +66,7 @@ function ComparisonTypewriterTable() {
 
       const row = comparisonRows[idx];
       const legEl = document.getElementById(`reactCellLegacy${idx}`);
-      const nadEl = document.getElementById(`reactCellNadico${idx}`);
+      const nadEl = document.getElementById(`reactCellJamco${idx}`);
       const rowEl = document.getElementById(`reactCompRow${idx}`);
       if (rowEl) rowEl.className = 'transition-colors bg-brand-tealSoft/30';
 
@@ -79,18 +79,18 @@ function ComparisonTypewriterTable() {
           clearInterval(legTimer);
           if (legEl) legEl.innerHTML = row.legacy;
 
-          // Start typing Nadico green line
+          // Start typing JAMCO green line
           let nadChar = 0;
           if (nadEl) nadEl.innerHTML = '';
           const nadTimer = setInterval(() => {
             nadChar += 2;
-            if (nadChar >= row.nadico.length) {
+            if (nadChar >= row.jamco.length) {
               clearInterval(nadTimer);
-              if (nadEl) nadEl.innerHTML = row.nadico;
+              if (nadEl) nadEl.innerHTML = row.jamco;
               if (rowEl) rowEl.className = 'transition-colors hover:bg-slate-50/60';
               setTimeout(() => typeRow(idx + 1), 80);
             } else {
-              if (nadEl) nadEl.innerHTML = row.nadico.slice(0, nadChar) + '<span class="inline-block w-1.5 h-3.5 bg-emerald-600 ml-1 animate-pulse align-middle"></span>';
+              if (nadEl) nadEl.innerHTML = row.jamco.slice(0, nadChar) + '<span class="inline-block w-1.5 h-3.5 bg-emerald-600 ml-1 animate-pulse align-middle"></span>';
             }
           }, 18);
         } else {
@@ -145,7 +145,7 @@ function ComparisonTypewriterTable() {
             <tr>
               <th className="p-5 w-1/4">Capability / Requirement</th>
               <th className="p-5 w-3/8 text-rose-700 bg-rose-50/50">Old Desktop / Excel Software</th>
-              <th className="p-5 w-3/8 text-emerald-800 bg-emerald-50">NadiCo School ERP (The Readly)</th>
+              <th className="p-5 w-3/8 text-emerald-800 bg-emerald-50">JAMCO School ERP (The Readly)</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 text-slate-600">
@@ -163,8 +163,8 @@ function ComparisonTypewriterTable() {
                   {row.legacy}
                 </td>
 
-                <td id={`reactCellNadico${idx}`} className="p-5 text-emerald-700 bg-emerald-50/30 font-bold">
-                  {row.nadico}
+                <td id={`reactCellJamco${idx}`} className="p-5 text-emerald-700 bg-emerald-50/30 font-bold">
+                  {row.jamco}
                 </td>
               </tr>
             ))}
@@ -198,14 +198,14 @@ export default function SchoolErpPage() {
 
   const handleZoomSubmit = (e) => {
     e.preventDefault();
-    const msg = `Hello NadiCo Technologies! I would like to book a 15-Minute Free Live Zoom Demo for my school.%0A%0A*Principal/Owner Name:* ${zoomFormData.name}%0A*Phone:* ${zoomFormData.phone}%0A*School Name:* ${zoomFormData.schoolName}%0A*City:* ${zoomFormData.city}%0A*Preferred Time Slot:* ${zoomFormData.preferredTime}`;
+    const msg = `Hello JAMCO Technologies! I would like to book a 15-Minute Free Live Zoom Demo for my school.%0A%0A*Principal/Owner Name:* ${zoomFormData.name}%0A*Phone:* ${zoomFormData.phone}%0A*School Name:* ${zoomFormData.schoolName}%0A*City:* ${zoomFormData.city}%0A*Preferred Time Slot:* ${zoomFormData.preferredTime}`;
     window.open(`https://wa.me/923337221552?text=${msg}`, '_blank');
     setZoomModalOpen(false);
   };
 
   const handleFormSubmit = (e) => {
     e.preventDefault();
-    const msg = `Hello NadiCo Technologies! I want a live demo & quotation for School Management ERP.%0A%0A*Name:* ${formData.name}%0A*Phone:* ${formData.phone}%0A*School:* ${formData.schoolName}%0A*Students:* ${formData.studentCount}%0A*City:* ${formData.city}%0A*Notes:* ${formData.notes || 'N/A'}`;
+    const msg = `Hello JAMCO Technologies! I want a live demo & quotation for School Management ERP.%0A%0A*Name:* ${formData.name}%0A*Phone:* ${formData.phone}%0A*School:* ${formData.schoolName}%0A*Students:* ${formData.studentCount}%0A*City:* ${formData.city}%0A*Notes:* ${formData.notes || 'N/A'}`;
     window.open(`https://wa.me/923337221552?text=${msg}`, '_blank');
     setFormSubmitted(true);
   };
@@ -267,7 +267,7 @@ export default function SchoolErpPage() {
             <span className="hidden sm:inline">Book a 15-Minute Free Live Zoom Demo</span>
           </button>
           <a
-            href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20want%20to%20book%20a%2015-minute%20live%20Zoom%20demo%20of%20your%20School%20ERP%20for%20our%20campus."
+            href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20want%20to%20book%20a%2015-minute%20live%20Zoom%20demo%20of%20your%20School%20ERP%20for%20our%20campus."
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-4 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_16px_rgba(37,211,102,0.35)] transition-all flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap"
@@ -452,7 +452,7 @@ export default function SchoolErpPage() {
               </span>
             </div>
             <p className="text-xs text-slate-700 leading-relaxed italic mb-4">
-              "NadiCo School ERP eliminated all our fee collection headaches. Every month, 3-part bank deposit slips in official Meezan Bank and HBL formats are generated in minutes, and automated overdue fee alerts are dispatched via WhatsApp. It is a truly dependable campus management system."
+              "JAMCO School ERP eliminated all our fee collection headaches. Every month, 3-part bank deposit slips in official Meezan Bank and HBL formats are generated in minutes, and automated overdue fee alerts are dispatched via WhatsApp. It is a truly dependable campus management system."
             </p>
           </div>
           <div className="pt-3 border-t border-slate-100">
@@ -535,7 +535,7 @@ export default function SchoolErpPage() {
           cursorColor="bg-emerald-400"
         />
         <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-          Your school holds sensitive student records, fee collection details, and staff payroll. NadiCo ERP protects your data with bank-standard encryption, Two-Factor Authentication (2FA), and complete audit logs so no unauthorized person can ever access or alter your files.
+          Your school holds sensitive student records, fee collection details, and staff payroll. JAMCO ERP protects your data with bank-standard encryption, Two-Factor Authentication (2FA), and complete audit logs so no unauthorized person can ever access or alter your files.
         </p>
       </div>
 
@@ -653,7 +653,7 @@ export default function SchoolErpPage() {
           highlightClass="teal-gradient-text"
         />
         <p className="text-slate-600 text-base leading-relaxed">
-          Explore all 14 integrated modules available inside The Readly ERP / NadiCo School ERP dashboard.
+          Explore all 14 integrated modules available inside The Readly ERP / JAMCO School ERP dashboard.
         </p>
       </div>
 
@@ -958,7 +958,7 @@ export default function SchoolErpPage() {
                 Automated Student & Staff Identity System
               </h3>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                Stop paying outside graphic designers and waiting weeks for annual student cards. NadiCo School ERP auto-populates student portraits, names, GR numbers, blood groups, emergency parent numbers, and scannable barcodes with zero manual formatting.
+                Stop paying outside graphic designers and waiting weeks for annual student cards. JAMCO School ERP auto-populates student portraits, names, GR numbers, blood groups, emergency parent numbers, and scannable barcodes with zero manual formatting.
               </p>
 
               <div className="space-y-3.5 pt-2">
@@ -1013,7 +1013,7 @@ export default function SchoolErpPage() {
 
               <div className="flex flex-wrap items-center gap-3 pt-3">
                 <a
-                  href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20see%20sample%20Student%20ID%20Card%20layouts%20in%20School%20ERP."
+                  href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20see%20sample%20Student%20ID%20Card%20layouts%20in%20School%20ERP."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-5 py-3 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center gap-2"
@@ -1130,7 +1130,7 @@ export default function SchoolErpPage() {
                 Official Smart Certificate Studio (with Public QR)
               </h3>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                Issuing school leaving certificates (SLC) and character testimonials used to require searching dusty physical registers and hours of handwriting. NadiCo School ERP generates legally compliant, verified certificates in 3 seconds directly from student records.
+                Issuing school leaving certificates (SLC) and character testimonials used to require searching dusty physical registers and hours of handwriting. JAMCO School ERP generates legally compliant, verified certificates in 3 seconds directly from student records.
               </p>
 
               <div className="space-y-3.5 pt-2">
@@ -1185,7 +1185,7 @@ export default function SchoolErpPage() {
 
               <div className="flex flex-wrap items-center gap-3 pt-3">
                 <a
-                  href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20see%20sample%20School%20Leaving%20Certificates%20generated%20by%20School%20ERP."
+                  href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20see%20sample%20School%20Leaving%20Certificates%20generated%20by%20School%20ERP."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-5 py-3 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center gap-2"
@@ -1284,7 +1284,7 @@ export default function SchoolErpPage() {
                 Autonomous Owner Balance Sheets & WhatsApp Digest
               </h3>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                As a school owner or chairman, you should never have to wait days for your accountant to calculate your school's actual financial status. NadiCo School ERP automates daily cash book tallies, monthly P&L statements, and sends an executive financial briefing straight to your personal WhatsApp every evening.
+                As a school owner or chairman, you should never have to wait days for your accountant to calculate your school's actual financial status. JAMCO School ERP automates daily cash book tallies, monthly P&L statements, and sends an executive financial briefing straight to your personal WhatsApp every evening.
               </p>
 
               <div className="space-y-3.5 pt-2">
@@ -1339,7 +1339,7 @@ export default function SchoolErpPage() {
 
               <div className="flex flex-wrap items-center gap-3 pt-3">
                 <a
-                  href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20want%20to%20see%20a%20demo%20of%20the%20Owner%20Financial%20Balance%20Sheet%20and%20Daily%20WhatsApp%20Summary."
+                  href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20want%20to%20see%20a%20demo%20of%20the%20Owner%20Financial%20Balance%20Sheet%20and%20Daily%20WhatsApp%20Summary."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-5 py-3 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center gap-2"
@@ -1421,7 +1421,7 @@ export default function SchoolErpPage() {
                 <div className="flex items-center justify-between text-[10px] pb-1 border-b border-white/20">
                   <div className="flex items-center gap-1.5 font-bold">
                     <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366]" fill="currentColor" />
-                    <span>NadiCo Daily Campus Pulse</span>
+                    <span>JAMCO Daily Campus Pulse</span>
                   </div>
                   <span className="text-[8px] text-emerald-200">6:00 PM Daily</span>
                 </div>
@@ -1477,7 +1477,7 @@ export default function SchoolErpPage() {
                 <span>Launch Live Rehan School Instance</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20request%20credentials%20for%20The%20Readly%20ERP%20demo." target="_blank" className="px-6 py-3.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_14px_rgba(37,211,102,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20request%20credentials%20for%20The%20Readly%20ERP%20demo." target="_blank" className="px-6 py-3.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_14px_rgba(37,211,102,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2">
                 <WhatsAppIcon className="w-4 h-4 text-white" />
                 <span>Request Custom Demo on WhatsApp</span>
               </a>
@@ -1523,7 +1523,7 @@ export default function SchoolErpPage() {
   </section>
 
   {/* ========================================================================= */}
-  {/* WHY PAKISTANI SCHOOLS CHOOSE NadiCo ERP (COMPARISON TABLE) */}
+  {/* WHY PAKISTANI SCHOOLS CHOOSE JAMCO ERP (COMPARISON TABLE) */}
   {/* ========================================================================= */}
   <section id="comparison" className="py-20 lg:py-28 bg-[#fafcfa]">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1533,12 +1533,12 @@ export default function SchoolErpPage() {
         <ScrollTypewriterTitle
           as="h2"
           className="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight"
-          prefix="How NadiCo ERP Outperforms "
+          prefix="How JAMCO ERP Outperforms "
           highlight="Outdated Legacy Systems"
           highlightClass="teal-gradient-text"
         />
         <p className="text-slate-600 text-base">
-          See why 250+ campuses across Pakistan have left old desktop software behind and switched to NadiCo ERP.
+          See why 250+ campuses across Pakistan have left old desktop software behind and switched to JAMCO ERP.
         </p>
       </div>
 
@@ -1605,7 +1605,7 @@ export default function SchoolErpPage() {
               "We personally format, validate, and import all your students' past Excel records completely free."
             </p>
             <p className="text-[11px] text-slate-500 leading-normal">
-              No staff headache. We convert your old student lists, family records & fee ledger into NadiCo ERP free.
+              No staff headache. We convert your old student lists, family records & fee ledger into JAMCO ERP free.
             </p>
           </div>
 
@@ -1843,7 +1843,7 @@ export default function SchoolErpPage() {
             Schedule a Free Live School ERP Walkthrough
           </h2>
           <p className="text-xs text-slate-600 leading-relaxed">
-            Fill this quick form and our educational deployment engineer will show you how NadiCo ERP generates your school's bank challans and report cards live on Zoom or WhatsApp.
+            Fill this quick form and our educational deployment engineer will show you how JAMCO ERP generates your school's bank challans and report cards live on Zoom or WhatsApp.
           </p>
         </div>
 
@@ -1980,7 +1980,7 @@ export default function SchoolErpPage() {
       </div>
 
       <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-xs reveal-on-scroll reveal-left">
-        <h4 className="font-heading font-bold text-slate-900 text-sm">How does Two-Factor Authentication (2FA) work in NadiCo ERP?</h4>
+        <h4 className="font-heading font-bold text-slate-900 text-sm">How does Two-Factor Authentication (2FA) work in JAMCO ERP?</h4>
         <p className="text-xs text-slate-600 mt-2 leading-relaxed">
           When 2FA is enabled, administrators and accountants log in using their password plus a 6-digit dynamic passcode generated on their smartphone (Google Authenticator) or sent via SMS. This ensures that even if someone discovers a password, they cannot breach your school's records.
         </p>
@@ -2016,7 +2016,7 @@ export default function SchoolErpPage() {
         as="h2"
         className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-tight"
         prefix="Ready to Modernize Your School with "
-        highlight="NadiCo ERP"
+        highlight="JAMCO ERP"
         highlightClass="text-brand-limeLight"
         suffix="?"
         cursorColor="bg-brand-lime"
@@ -2034,7 +2034,7 @@ export default function SchoolErpPage() {
           <Video className="w-4 h-4 text-brand-charcoal" />
           <span>Book a 15-Minute Free Live Zoom Demo</span>
         </button>
-        <a href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20NadiCo%20School%20ERP." target="_blank" className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all shadow-[0_4px_18px_rgba(37,211,102,0.4)] hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2">
+        <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20JAMCO%20School%20ERP." target="_blank" className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all shadow-[0_4px_18px_rgba(37,211,102,0.4)] hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2">
           <WhatsAppIcon className="w-5 h-5 text-white" />
           <span>Chat on WhatsApp (+92 333 722 1552)</span>
         </a>
@@ -2167,7 +2167,7 @@ export default function SchoolErpPage() {
   <div className="fixed bottom-3 left-4 z-40 hidden md:flex items-center gap-3 bg-white/95 backdrop-blur-md p-2 pl-3.5 pr-3 rounded-full border border-slate-200 shadow-xl text-xs">
     <div className="flex items-center gap-2 font-bold text-slate-800">
       <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-      <span>NadiCo School ERP Live Walkthrough</span>
+      <span>JAMCO School ERP Live Walkthrough</span>
     </div>
     <button
       onClick={() => setZoomModalOpen(true)}

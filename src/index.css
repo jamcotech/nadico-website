@@ -196,7 +196,7 @@
     /* TAILORED SVG TECH ICON WATERMARKS: PARTNERSHIP, WEB & DIGITAL GROWTH     */
     /* ========================================================================= */
     
-    /* 1. Partnership, Trust & SLA Icons (Why Organizations Partner With NADICO) */
+    /* 1. Partnership, Trust & SLA Icons (Why Organizations Partner With JAMCO) */
     .tech-icons-bg-partnership {
       background-image: 
         radial-gradient(rgba(0, 101, 132, 0.07) 1.2px, transparent 1.2px),
@@ -384,7 +384,7 @@
     }
 
     /* ========================================================================= */
-    /* METALLIC SILVER SWEEP (BOTTOM-LEFT TO TOP-RIGHT) EFFECT FOR NADICO LOGO    */
+    /* METALLIC SILVER SWEEP (BOTTOM-LEFT TO TOP-RIGHT) EFFECT FOR JAMCO LOGO    */
     /* ========================================================================= */
     .silver-sheen-logo-wrap {
       position: relative;
@@ -399,8 +399,8 @@
       position: absolute;
       inset: 0;
       pointer-events: none;
-      -webkit-mask-image: url('/LOGO.png');
-      mask-image: url('/LOGO.png');
+      -webkit-mask-image: url('/LOGO-001.png?v=3');
+      mask-image: url('/LOGO-001.png?v=3');
       -webkit-mask-size: contain;
       mask-size: contain;
       -webkit-mask-repeat: no-repeat;

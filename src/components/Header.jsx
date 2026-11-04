@@ -47,8 +47,8 @@ export default function Header() {
               <Link to="/" onClick={scrollToTop} className="flex items-center gap-3.5 group py-1 shrink-0">
                 <div className="silver-sheen-logo-wrap transition-transform group-hover:scale-105">
                   <img
-                    src="/LOGO.png"
-                    alt="NadiCo Technologies"
+                    src="/LOGO-001.png?v=3"
+                    alt="JAMCO Technologies"
                     className="h-10 sm:h-12 w-auto object-contain drop-shadow-sm"
                   />
                   <div className="silver-sheen-overlay" aria-hidden="true"></div>
@@ -243,8 +243,8 @@ export default function Header() {
           <Link to="/" onClick={() => setDrawerOpen(false)} className="flex items-center gap-2">
             <div className="silver-sheen-logo-wrap">
               <img
-                src="/LOGO.png"
-                alt="NadiCo Technologies"
+                src="/LOGO-001.png?v=3"
+                alt="JAMCO Technologies"
                 className="h-10 w-auto object-contain"
               />
               <div className="silver-sheen-overlay" aria-hidden="true"></div>
@@ -265,7 +265,7 @@ export default function Header() {
           <div className="flex items-center justify-between p-2.5 rounded-xl bg-brand-tealSoft border border-brand-tealBorder text-brand-teal text-[11px] font-semibold">
             <span className="flex items-center gap-1.5 font-bold">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              NadiCo Cloud Architecture
+              JAMCO Cloud Architecture
             </span>
             <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">
               Online
@@ -376,7 +376,7 @@ export default function Header() {
                   onClick={() => setDrawerOpen(false)}
                   className="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-[11px] font-semibold text-slate-700 text-center"
                 >
-                  Why NadiCo
+                  Why JAMCO
                 </a>
                 <a
                   href="#pricing"
@@ -424,7 +424,7 @@ export default function Header() {
               onClick={() => setDrawerOpen(false)}
               className="block px-3 py-2 text-xs font-semibold text-slate-600 hover:text-brand-teal transition-colors"
             >
-              About NadiCo Tech
+              About JAMCO Tech
             </Link>
             <Link
               to="/contact"
@@ -459,7 +459,7 @@ export default function Header() {
             </a>
 
             <a
-              href="https://wa.me/923337221552?text=Hello%20NadiCo%20Technologies,%20I%20want%20to%20consult%20regarding%20ERP%20software."
+              href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20want%20to%20consult%20regarding%20ERP%20software."
               target="_blank"
               rel="noopener noreferrer"
               className="py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 text-center flex items-center justify-center gap-1.5 shadow-[0_4px_14px_rgba(37,211,102,0.35)] transition-all"
