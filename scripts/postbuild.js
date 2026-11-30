@@ -184,6 +184,8 @@ if (fs.existsSync(distIndex)) {
         /<script\s+type="application\/ld\+json">.*?<\/script>/s,
         `<script type="application/ld+json">\n${schemaString}\n  </script>`
       );
+    } else if (meta.schema === null) {
+      html = html.replace(/<script\s+type="application\/ld\+json">.*?<\/script>\s*/s, '');
     }
 
     const outputPath = path.resolve('dist', filename);
