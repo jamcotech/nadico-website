@@ -45,7 +45,7 @@ export default function Footer() {
             <li><Link to="/school-erp" className="text-white/90 hover:text-white hover:underline transition-colors flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-brand-limeLight"></span> School Management ERP</Link></li>
             <li><Link to="/hospital-hms" className="text-white/90 hover:text-white hover:underline transition-colors flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-brand-limeLight"></span> Hospital Management (HMS)</Link></li>
             <li><Link to="/inventory-pos" className="text-white/90 hover:text-white hover:underline transition-colors flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-brand-limeLight"></span> Inventory Management & POS</Link></li>
-            <li><a href="https://thereadlyerp.vercel.app/rehan" target="_blank" className="text-white font-bold hover:underline flex items-center gap-1.5 pt-1.5 bg-white/15 hover:bg-white/25 border border-white/20 px-2.5 py-1 rounded-lg w-fit transition-all shadow-xs"><span className="text-brand-limeLight">●</span> The Readly Live Portal <ExternalLink className="w-3 h-3 text-white" /></a></li>
+            <li><a href="https://thereadlyerp.vercel.app/rehan" target="_blank" rel="noopener noreferrer" className="text-white font-bold hover:underline flex items-center gap-1.5 pt-1.5 bg-white/15 hover:bg-white/25 border border-white/20 px-2.5 py-1 rounded-lg w-fit transition-all shadow-xs"><span className="text-brand-limeLight">●</span> The Readly Live Portal <ExternalLink className="w-3 h-3 text-white" /></a></li>
           </ul>
         </div>
 
@@ -97,7 +97,7 @@ export default function Footer() {
         <div className="flex items-center gap-4">
           <a href="#hero" className="text-white/85 hover:text-white hover:underline transition-colors">Back to top ↑</a>
           <span>•</span>
-          <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" className="text-white/85 hover:text-white hover:underline transition-colors">The Readly ERP Instance</a>
+          <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" rel="noopener noreferrer" className="text-white/85 hover:text-white hover:underline transition-colors">The Readly ERP Instance</a>
         </div>
       </div>
     </div>

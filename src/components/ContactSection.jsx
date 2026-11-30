@@ -71,7 +71,7 @@ export default function ContactSection() {
               </a>
 
               {/* WhatsApp */}
-              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20request%20a%20live%20demo%20and%20consultation." target="_blank" className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 hover:border-emerald-500 hover:shadow-md flex items-center gap-4 transition-all group">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20request%20a%20live%20demo%20and%20consultation." target="_blank" rel="noopener noreferrer" className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 hover:border-emerald-500 hover:shadow-md flex items-center gap-4 transition-all group">
                 <div className="w-12 h-12 rounded-xl bg-gradient-to-tr from-[#128C7E] to-[#25D366] text-white flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-[0_4px_12px_rgba(37,211,102,0.35)]">
                   <WhatsAppIcon className="w-6 h-6 text-white" />
                 </div>

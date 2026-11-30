@@ -6,6 +6,8 @@ import Footer from '../components/Footer.jsx';
 import FloatingWhatsApp from '../components/FloatingWhatsApp.jsx';
 import WhatsAppIcon from '../components/WhatsAppIcon.jsx';
 import SchoolSavingsCalculator from '../components/SchoolSavingsCalculator.jsx';
+import SEO from '../components/SEO.jsx';
+import { seoRoutes } from '../utils/seoConfig.js';
 import { initScrollReveal } from '../utils/useScrollReveal.js';
 
 const comparisonRows = [
@@ -222,6 +224,7 @@ export default function SchoolErpPage() {
 
   return (
     <div className="font-sans antialiased selection:bg-brand-teal selection:text-white relative flex flex-col min-h-screen">
+      <SEO {...seoRoutes.schoolErp} />
       {/* Fixed IT & Digital Tech Background Overlay */}
       <div className="fixed inset-0 pointer-events-none z-[-1] opacity-50 bg-tech-circuit-overlay"></div>
 
@@ -1473,11 +1476,11 @@ export default function SchoolErpPage() {
               Experience the actual live production dashboard deployed for operational campuses. View real-time attendance graphs, test the fee challan generator, and inspect student records hands-on.
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2">
-              <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" className="px-7 py-3.5 rounded-xl font-bold text-xs sm:text-sm text-brand-charcoal bg-brand-lime hover:bg-brand-limeLight transition-all shadow-button-lime flex items-center gap-2">
+              <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" rel="noopener noreferrer" className="px-7 py-3.5 rounded-xl font-bold text-xs sm:text-sm text-brand-charcoal bg-brand-lime hover:bg-brand-limeLight transition-all shadow-button-lime flex items-center gap-2">
                 <span>Launch Live Rehan School Instance</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20request%20credentials%20for%20The%20Readly%20ERP%20demo." target="_blank" className="px-6 py-3.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_14px_rgba(37,211,102,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20request%20credentials%20for%20The%20Readly%20ERP%20demo." target="_blank" rel="noopener noreferrer" className="px-6 py-3.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 shadow-[0_4px_14px_rgba(37,211,102,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2">
                 <WhatsAppIcon className="w-4 h-4 text-white" />
                 <span>Request Custom Demo on WhatsApp</span>
               </a>
@@ -2034,7 +2037,7 @@ export default function SchoolErpPage() {
           <Video className="w-4 h-4 text-brand-charcoal" />
           <span>Book a 15-Minute Free Live Zoom Demo</span>
         </button>
-        <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20JAMCO%20School%20ERP." target="_blank" className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all shadow-[0_4px_18px_rgba(37,211,102,0.4)] hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2">
+        <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20JAMCO%20School%20ERP." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all shadow-[0_4px_18px_rgba(37,211,102,0.4)] hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2">
           <WhatsAppIcon className="w-5 h-5 text-white" />
           <span>Chat on WhatsApp (+92 333 722 1552)</span>
         </a>

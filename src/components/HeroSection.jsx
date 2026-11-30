@@ -241,13 +241,13 @@ export default function HeroSection() {
                 <span className="hidden sm:inline">Explore School ERP Modules</span>
                 <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4 shrink-0 hidden md:inline" />
               </Link>
-              <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" className="flex-1 sm:flex-none px-2 sm:px-7 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 hover:border-brand-teal transition-all duration-200 shadow-sm flex items-center justify-center gap-1 sm:gap-2 group whitespace-nowrap">
+              <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" rel="noopener noreferrer" className="flex-1 sm:flex-none px-2 sm:px-7 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 hover:border-brand-teal transition-all duration-200 shadow-sm flex items-center justify-center gap-1 sm:gap-2 group whitespace-nowrap">
                 <span className="w-2 h-2 rounded-full bg-brand-lime shrink-0"></span>
                 <span className="sm:hidden">Live Demo</span>
                 <span className="hidden sm:inline">View Live School Portal</span>
                 <ExternalLink className="w-3 h-3 sm:w-4 sm:h-4 text-slate-400 group-hover:text-brand-teal transition-transform shrink-0 hidden md:inline" />
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20JAMCO%20School%20ERP." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20JAMCO%20School%20ERP." target="_blank" rel="noopener noreferrer" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Consult on WhatsApp</span>
@@ -290,7 +290,7 @@ export default function HeroSection() {
                 <span className="sm:hidden">Book Demo</span>
                 <span className="hidden sm:inline">Request Clinical HMS Walkthrough</span>
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Hospital%20Management%20System." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Hospital%20Management%20System." target="_blank" rel="noopener noreferrer" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Consult on WhatsApp</span>
@@ -333,7 +333,7 @@ export default function HeroSection() {
                 <span className="sm:hidden">POS Demo</span>
                 <span className="hidden sm:inline">Request Retail POS Demo</span>
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20inquire%20about%20POS%20and%20Inventory%20System." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20inquire%20about%20POS%20and%20Inventory%20System." target="_blank" rel="noopener noreferrer" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Consult on WhatsApp</span>
@@ -376,7 +376,7 @@ export default function HeroSection() {
                 <span className="sm:hidden">Marketing</span>
                 <span className="hidden sm:inline">Digital Marketing & SEO</span>
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20discuss%20a%20new%20website%20project." target="_blank" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20discuss%20a%20new%20website%20project." target="_blank" rel="noopener noreferrer" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
                 <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">Start Web Consultation</span>

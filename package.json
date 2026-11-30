@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/postbuild.js",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:health": "node scripts/health-audit.js"
   },
   "dependencies": {
     "lucide-react": "^1.61.0",

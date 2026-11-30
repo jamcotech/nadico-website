@@ -10,6 +10,8 @@ import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import FloatingWhatsApp from '../components/FloatingWhatsApp.jsx';
 import WhatsAppIcon from '../components/WhatsAppIcon.jsx';
+import SEO from '../components/SEO.jsx';
+import { seoRoutes } from '../utils/seoConfig.js';
 
 export default function HospitalHmsPage() {
   const [selectedTier, setSelectedTier] = useState('clinic');
@@ -113,6 +115,7 @@ export default function HospitalHmsPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans selection:bg-brand-teal selection:text-white flex flex-col">
+      <SEO {...seoRoutes.hospitalHms} />
       <Header />
 
       {/* TOP HERO BANNER */}

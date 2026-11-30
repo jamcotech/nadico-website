@@ -10,6 +10,8 @@ import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import FloatingWhatsApp from '../components/FloatingWhatsApp.jsx';
 import WhatsAppIcon from '../components/WhatsAppIcon.jsx';
+import SEO from '../components/SEO.jsx';
+import { seoRoutes } from '../utils/seoConfig.js';
 
 export default function InventoryPosPage() {
   const [selectedTier, setSelectedTier] = useState('retail');
@@ -113,6 +115,7 @@ export default function InventoryPosPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-800 font-sans selection:bg-brand-teal selection:text-white flex flex-col">
+      <SEO {...seoRoutes.inventoryPos} />
       <Header />
 
       {/* TOP HERO BANNER */}
