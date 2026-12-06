@@ -4,25 +4,6 @@ import path from 'node:path';
 const distIndex = path.resolve('dist/index.html');
 
 const routeMetadata = {
-  'school-management-system.html': {
-    title: 'School Management Software in Pakistan | JAMCO School ERP System',
-    description: 'Complete School Management Software in Pakistan with fee management, student attendance, examination results, and parent/teacher portals.',
-    keywords: 'School Management Software in Pakistan, School ERP Software in Pakistan, School Fee Management System, Student Attendance Management Software, School Administration Software, JAMCO Technologies',
-    canonical: 'https://jamco.pk/school-management-system',
-    schema: {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "JAMCO School Management ERP",
-      "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Cloud / Web / iOS / Android",
-      "description": "Complete School Management Software in Pakistan featuring fee management, attendance tracking, examination results, and Admin, Teacher, Student & Parent portals.",
-      "offers": {
-        "@type": "Offer",
-        "price": "30",
-        "priceCurrency": "PKR"
-      }
-    }
-  },
   'school-erp.html': {
     title: 'Best School Management Software in Pakistan | WhatsApp Alerts & 3-Part Challan ERP - JAMCO Tech',
     description: 'The #1 School Management Software in Pakistan with automatic WhatsApp alerts, 3-part bank fee challans, biometric attendance, CAIE/BISE examination engine & student-parent portals.',

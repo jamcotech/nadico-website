@@ -2,11 +2,6 @@ import React, { useEffect } from 'react';
 import Header from '../components/Header.jsx';
 import HeroSection from '../components/HeroSection.jsx';
 import ClientMarquee from '../components/ClientMarquee.jsx';
-import SchoolProblemsSolutions from '../components/SchoolProblemsSolutions.jsx';
-import FourErpPortals from '../components/FourErpPortals.jsx';
-import ErpShowcaseGallery from '../components/ErpShowcaseGallery.jsx';
-import SchoolSavingsCalculator from '../components/SchoolSavingsCalculator.jsx';
-import TrustSecuritySection from '../components/TrustSecuritySection.jsx';
 import ErpSolutions from '../components/ErpSolutions.jsx';
 import WebAndMarketing from '../components/WebAndMarketing.jsx';
 import WhyJamco from '../components/WhyJamco.jsx';
@@ -38,15 +33,6 @@ export default function HomePage() {
       <main className="flex-1">
         <HeroSection />
         <ClientMarquee />
-        <SchoolProblemsSolutions />
-        <FourErpPortals />
-        <ErpShowcaseGallery />
-        <section id="pricing" className="py-16 lg:py-24 bg-slate-50/70 border-t border-slate-200">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <SchoolSavingsCalculator showExploreLink={true} />
-          </div>
-        </section>
-        <TrustSecuritySection />
         <ErpSolutions />
         <WebAndMarketing />
         <WhyJamco />

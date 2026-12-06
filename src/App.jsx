@@ -47,7 +47,6 @@ export default function App() {
       <Suspense fallback={<PageLoader />}>
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/school-management-system" element={<SchoolErpPage />} />
           <Route path="/school-erp" element={<SchoolErpPage />} />
           <Route path="/hospital-hms" element={<HospitalHmsPage />} />
           <Route path="/inventory-pos" element={<InventoryPosPage />} />

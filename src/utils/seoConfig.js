@@ -79,10 +79,10 @@ export const seoRoutes = {
   },
 
   schoolErp: {
-    title: 'School Management Software in Pakistan | WhatsApp Alerts & 3-Part Challan ERP - JAMCO Tech',
-    description: 'Complete School Management Software in Pakistan with fee management, student attendance, examination results, 3-part bank challans & parent/teacher portals.',
-    keywords: 'School Management Software in Pakistan, School ERP Software in Pakistan, School Fee Management System, Student Attendance Management Software, School Administration Software, Best School Software Karachi, School Management System Lahore, The Readly ERP',
-    canonical: `${siteBaseUrl}/school-management-system`,
+    title: 'Best School Management Software in Pakistan | WhatsApp Alerts & 3-Part Challan ERP - JAMCO Tech',
+    description: 'The #1 School Management Software in Pakistan with automatic WhatsApp alerts, 3-part bank fee challans, biometric attendance, CAIE/BISE examination engine & student-parent portals.',
+    keywords: 'School Management Software Pakistan, School ERP Pakistan, Best School Software Karachi, School Management System Lahore, School Fee Challan System, School WhatsApp Alerts Pakistan, School Management System Rawalpindi, School Software Faisalabad, The Readly ERP',
+    canonical: `${siteBaseUrl}/school-erp`,
     ogImage: `${siteBaseUrl}/LOGO-001.png`,
     schema: {
       '@context': 'https://schema.org',
