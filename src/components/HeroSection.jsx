@@ -109,6 +109,8 @@ export default function HeroSection() {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [activeSuite, setActiveSuite] = useState('school');
   const [paused, setPaused] = useState(false);
+  const [showRealScreenshots, setShowRealScreenshots] = useState(true);
+  const [realHeroView, setRealHeroView] = useState('students');
 
   // Subtabs
   const [schoolSubTab, setSchoolSubTab] = useState('dashboard');
@@ -137,14 +139,7 @@ export default function HeroSection() {
   const nextSlide = () => goToSlide(currentSlide + 1);
   const prevSlide = () => goToSlide(currentSlide - 1);
 
-  // Autoplay
-  useEffect(() => {
-    if (paused) return;
-    const timer = setInterval(() => {
-      goToSlide(currentSlide + 1);
-    }, 6000);
-    return () => clearInterval(timer);
-  }, [currentSlide, paused]);
+  // Autoplay disabled so School Management ERP remains primary focus unless user selects another tab
 
   // Attendance toggle
   const toggleAttendance = (index) => {
@@ -227,30 +222,31 @@ export default function HeroSection() {
 
             <SlideTypewriter
               active={currentSlide === 0}
-              prefix="Intelligent "
+              prefix="Complete "
               highlight="School Management ERP"
               highlightClass="teal-gradient-text"
-              suffix=" & Native Mobile Apps"
-              paragraph="Trusted by 250+ campuses across Pakistan. Automated 3-part bank fee challans, instant WhatsApp parent alerts, 1-tap biometric attendance, and board-compliant exam report cards."
+              suffix=" for Modern Schools"
+              paragraph="Manage students, fees, attendance, examinations, teachers and parent communication through one powerful school management platform."
             />
 
-            <div className="flex flex-row items-center justify-center gap-1.5 sm:gap-3.5 pt-2 w-full max-w-full">
-              <Link to="/school-erp" className="flex-1 sm:flex-none px-2 sm:px-7 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-brand-teal hover:bg-brand-tealDark transition-all duration-200 shadow-button flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
-                <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-brand-limeLight shrink-0" />
-                <span className="sm:hidden">School ERP</span>
-                <span className="hidden sm:inline">Explore School ERP Modules</span>
-                <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4 shrink-0 hidden md:inline" />
-              </Link>
-              <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" rel="noopener noreferrer" className="flex-1 sm:flex-none px-2 sm:px-7 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 hover:border-brand-teal transition-all duration-200 shadow-sm flex items-center justify-center gap-1 sm:gap-2 group whitespace-nowrap">
-                <span className="w-2 h-2 rounded-full bg-brand-lime shrink-0"></span>
-                <span className="sm:hidden">Live Demo</span>
-                <span className="hidden sm:inline">View Live School Portal</span>
-                <ExternalLink className="w-3 h-3 sm:w-4 sm:h-4 text-slate-400 group-hover:text-brand-teal transition-transform shrink-0 hidden md:inline" />
+            <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 pt-2 w-full max-w-full">
+              <a href="#contact" className="px-4 sm:px-7 py-2.5 sm:py-3.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-brand-teal hover:bg-brand-tealDark transition-all duration-200 shadow-button flex items-center justify-center gap-2 whitespace-nowrap">
+                <Calendar className="w-4 h-4 text-brand-limeLight shrink-0" />
+                <span>Book a Free Demo</span>
               </a>
-              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20demo%20for%20JAMCO%20School%20ERP." target="_blank" rel="noopener noreferrer" className="flex-1 sm:flex-none px-2 sm:px-6 py-2 sm:py-3.5 rounded-lg sm:rounded-xl text-[10px] xs:text-[11px] sm:text-xs md:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap">
-                <WhatsAppIcon className="w-3 h-3 sm:w-4 sm:h-4 text-white shrink-0" />
-                <span className="sm:hidden">WhatsApp</span>
-                <span className="hidden sm:inline">Consult on WhatsApp</span>
+              <Link to="/school-management-system" className="px-4 sm:px-6 py-2.5 sm:py-3.5 rounded-xl text-xs sm:text-sm font-bold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 hover:border-brand-teal transition-all duration-200 shadow-sm flex items-center justify-center gap-2 whitespace-nowrap">
+                <Sparkles className="w-4 h-4 text-brand-teal shrink-0" />
+                <span>Explore ERP Features</span>
+                <ArrowRight className="w-4 h-4 shrink-0" />
+              </Link>
+              <a href="https://thereadlyerp.vercel.app/rehan" target="_blank" rel="noopener noreferrer" className="px-4 sm:px-5 py-2.5 sm:py-3.5 rounded-xl text-xs sm:text-sm font-bold text-brand-teal bg-brand-tealSoft hover:bg-brand-teal/15 border border-brand-tealBorder transition-all duration-200 flex items-center justify-center gap-1.5 group whitespace-nowrap">
+                <span className="w-2 h-2 rounded-full bg-brand-lime shrink-0"></span>
+                <span>Live Portal</span>
+                <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+              </a>
+              <a href="https://wa.me/923337221552?text=Hello%20JAMCO%20Technologies,%20I%20would%20like%20to%20schedule%20a%20free%20demo%20for%20JAMCO%20School%20Management%20ERP." target="_blank" rel="noopener noreferrer" className="px-4 sm:px-5 py-2.5 sm:py-3.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-95 transition-all duration-200 shadow-[0_4px_14px_rgba(37,211,102,0.35)] flex items-center justify-center gap-2 whitespace-nowrap">
+                <WhatsAppIcon className="w-4 h-4 text-white shrink-0" />
+                <span>WhatsApp</span>
               </a>
             </div>
 
@@ -407,6 +403,44 @@ export default function HeroSection() {
       {/* ========================================================================= */}
       <div className="mt-8 lg:mt-10 relative max-w-6xl mx-auto">
 
+        {activeSuite === 'school' && (
+          <div className="flex flex-wrap items-center justify-center gap-2 mb-4">
+            <button
+              type="button"
+              onClick={() => { setShowRealScreenshots(true); setRealHeroView('students'); }}
+              className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${
+                showRealScreenshots && realHeroView === 'students'
+                  ? 'bg-brand-teal text-white border-brand-teal shadow-xs'
+                  : 'bg-white text-slate-700 border-slate-200 hover:border-brand-teal'
+              }`}
+            >
+              Student Directory (Live Screenshot)
+            </button>
+            <button
+              type="button"
+              onClick={() => { setShowRealScreenshots(true); setRealHeroView('finance'); }}
+              className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${
+                showRealScreenshots && realHeroView === 'finance'
+                  ? 'bg-brand-teal text-white border-brand-teal shadow-xs'
+                  : 'bg-white text-slate-700 border-slate-200 hover:border-brand-teal'
+              }`}
+            >
+              Finance &amp; Profit/Loss (Live Screenshot)
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowRealScreenshots(false)}
+              className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${
+                !showRealScreenshots
+                  ? 'bg-slate-900 text-white border-slate-900 shadow-xs'
+                  : 'bg-white text-slate-700 border-slate-200 hover:border-slate-400'
+              }`}
+            >
+              Interactive ERP Simulator
+            </button>
+          </div>
+        )}
+
                 {/* Device Grid Container (Widescreen 16:10 Laptop + Compact Edge Phone) */}
         <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
           
@@ -442,6 +476,16 @@ export default function HeroSection() {
                 {/* ========================================================= */}
                 {/* SUITE 1: SCHOOL MANAGEMENT ERP (THE READLY ERP) */}
                 {/* ========================================================= */}
+                {activeSuite === 'school' && showRealScreenshots ? (
+                  <div className="h-full w-full bg-white flex items-center justify-center overflow-hidden">
+                    <img
+                      src={realHeroView === 'finance' ? '/assets/erp/admin-finance-profit-loss.jpg' : '/assets/erp/admin-student-directory.png'}
+                      alt={realHeroView === 'finance' ? 'JAMCO School ERP Finance and Profit Loss Dashboard' : 'JAMCO School ERP Student Directory Dashboard'}
+                      className="w-full h-full object-contain bg-white"
+                      fetchPriority="high"
+                    />
+                  </div>
+                ) : (
                 <div id="viewSchoolERP" className={`h-full flex flex-col justify-between overflow-hidden ${activeSuite === 'school' ? '' : 'hidden'}`}>
                   
                   {/* READLY ERP TOP BAR (EXACT BRANDING FROM USER'S SCREENSHOT) */}
@@ -883,6 +927,7 @@ export default function HeroSection() {
                   </div>
 
                 </div>
+                )}
 
 
                 {/* ========================================================= */}
@@ -1758,6 +1803,15 @@ export default function HeroSection() {
               <div id="mobilePhoneScreen" className="relative bg-white rounded-[26px] overflow-hidden p-2.5 pt-7 text-slate-800 min-h-[380px] sm:min-h-[400px] border border-slate-200 flex flex-col justify-between edge-screen-frame">
                 
                 {/* MOBILE VIEW 1: SCHOOL (INTERNAL TABS) */}
+                {activeSuite === 'school' && showRealScreenshots ? (
+                  <div className="flex-1 flex items-center justify-center bg-white overflow-hidden rounded-xl">
+                    <img
+                      src={realHeroView === 'finance' ? '/assets/erp/teacher-portal-mobile.jpg' : '/assets/erp/parent-portal-mobile.jpg'}
+                      alt={realHeroView === 'finance' ? 'JAMCO School ERP Teacher Dashboard Mobile App' : 'JAMCO School ERP Parent Portal Mobile App'}
+                      className="w-full h-full object-contain bg-white"
+                    />
+                  </div>
+                ) : (
                 <div id="mobileViewSchool" className={`space-y-1 sm:space-y-2 flex-1 flex flex-col justify-between ${activeSuite === 'school' ? '' : 'hidden'}`}>
                   
                   <div className="space-y-1.5">
@@ -1878,6 +1932,7 @@ export default function HeroSection() {
                   </div>
 
                 </div>
+                )}
 
 
                 {/* MOBILE VIEW 2: HOSPITAL HMS (INTERNAL TABS) */}

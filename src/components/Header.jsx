@@ -56,7 +56,7 @@ export default function Header() {
               </Link>
 
               {/* DESKTOP NAVIGATION LINKS (UNIFIED & RELIABLE ACROSS ALL PAGES) */}
-              <nav className="hidden lg:flex items-center gap-6 xl:gap-7 text-sm font-semibold text-slate-700">
+              <nav className="hidden lg:flex items-center gap-5 xl:gap-6 text-sm font-semibold text-slate-700" aria-label="Primary Navigation">
                 <Link
                   to="/"
                   onClick={scrollToTop}
@@ -65,40 +65,46 @@ export default function Header() {
                   Home
                 </Link>
 
-                {/* ERP SOLUTIONS MEGA-DROPDOWN */}
+                <Link
+                  to="/school-management-system"
+                  className={`hover:text-brand-teal transition-colors flex items-center gap-1.5 ${
+                    location.pathname === '/school-management-system' || isSchoolErp ? 'text-brand-teal font-bold' : ''
+                  }`}
+                >
+                  <span>School ERP</span>
+                  <span className="px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-brand-limeSoft text-brand-limeDark border border-brand-limeBorder">
+                    CORE
+                  </span>
+                </Link>
+
+                <Link
+                  to="/#features"
+                  className="hover:text-brand-teal transition-colors"
+                >
+                  Features
+                </Link>
+
+                <Link
+                  to="/#pricing"
+                  className="hover:text-brand-teal transition-colors"
+                >
+                  Pricing
+                </Link>
+
+                {/* OTHER SERVICES MEGA-DROPDOWN */}
                 <div className="relative group" id="erpDropdownContainer">
                   <button
-                    className="flex items-center gap-1.5 hover:text-brand-teal transition-colors py-2 focus:outline-none"
+                    type="button"
+                    className="flex items-center gap-1 hover:text-brand-teal transition-colors py-2 focus:outline-none"
                     aria-expanded="false"
                   >
-                    <span>ERP Systems</span>
-                    <span className="px-1.5 py-0.5 rounded text-[10px] font-extrabold bg-brand-tealSoft text-brand-teal border border-brand-tealBorder">
-                      CORE
-                    </span>
+                    <span>Other Services</span>
                     <ChevronDown className="w-4 h-4 text-slate-400 group-hover:text-brand-teal group-hover:rotate-180 transition-transform" />
                   </button>
 
                   {/* Dropdown Menu Box */}
                   <div className="absolute top-full left-0 w-80 p-3 bg-white border border-slate-200 rounded-2xl shadow-xl opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
                     
-                    {/* School ERP Item */}
-                    <Link
-                      to="/school-erp"
-                      className="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors group/item"
-                    >
-                      <div className="w-10 h-10 rounded-xl bg-brand-tealSoft border border-brand-tealBorder flex items-center justify-center text-brand-teal shrink-0 group-hover/item:bg-brand-teal group-hover/item:text-white transition-colors">
-                        <GraduationCap className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <div className="font-bold text-slate-900 text-xs flex items-center gap-1.5">
-                          <span>School Management ERP</span>
-                          <span className="px-1.5 py-0.2 rounded text-[9px] bg-brand-limeSoft text-brand-limeDark font-bold">FLAGSHIP</span>
-                        </div>
-                        <div className="text-slate-500 text-[11px] leading-tight mt-0.5">Admissions, bank challans, exam cards & teacher app</div>
-                      </div>
-                    </Link>
-
-                    {/* Hospital HMS Item */}
                     <Link
                       to="/hospital-hms"
                       className="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors group/item"
@@ -108,11 +114,10 @@ export default function Header() {
                       </div>
                       <div>
                         <div className="font-bold text-slate-900 text-xs">Hospital Management (HMS)</div>
-                        <div className="text-slate-500 text-[11px] leading-tight mt-0.5">OPD/IPD tokens, EMR, pharmacy POS & lab tests</div>
+                        <div className="text-slate-500 text-[11px] leading-tight mt-0.5">OPD/IPD tokens, EMR, pharmacy POS &amp; lab tests</div>
                       </div>
                     </Link>
 
-                    {/* Inventory & POS Item */}
                     <Link
                       to="/inventory-pos"
                       className="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors group/item"
@@ -121,40 +126,40 @@ export default function Header() {
                         <ShoppingCart className="w-5 h-5" />
                       </div>
                       <div>
-                        <div className="font-bold text-slate-900 text-xs">Inventory & POS System</div>
-                        <div className="text-slate-500 text-[11px] leading-tight mt-0.5">Barcode retail checkout, stock ledger & purchase orders</div>
+                        <div className="font-bold text-slate-900 text-xs">Inventory &amp; POS System</div>
+                        <div className="text-slate-500 text-[11px] leading-tight mt-0.5">Barcode retail checkout, stock ledger &amp; purchase orders</div>
                       </div>
                     </Link>
 
-                    {/* Live Link Footer */}
-                    <div className="pt-2 mt-1 border-t border-slate-100 flex items-center justify-between px-2 text-[11px]">
-                      <span className="text-slate-500 font-medium">Looking for school demo?</span>
-                      <a
-                        href="https://thereadlyerp.vercel.app/rehan"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-bold text-brand-teal hover:text-brand-limeDark flex items-center gap-1"
-                      >
-                        Test Live Instance <ArrowRight className="w-3 h-3" />
-                      </a>
-                    </div>
+                    <Link
+                      to="/web-development"
+                      className="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                    >
+                      <div className="w-10 h-10 rounded-xl bg-brand-tealSoft border border-brand-tealBorder flex items-center justify-center text-brand-teal shrink-0 group-hover/item:bg-brand-teal group-hover/item:text-white transition-colors">
+                        <Layout className="w-5 h-5" />
+                      </div>
+                      <div>
+                        <div className="font-bold text-slate-900 text-xs">Custom Web Development</div>
+                        <div className="text-slate-500 text-[11px] leading-tight mt-0.5">Corporate websites, SaaS portals &amp; cloud web apps</div>
+                      </div>
+                    </Link>
+
+                    <Link
+                      to="/digital-marketing"
+                      className="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors group/item"
+                    >
+                      <div className="w-10 h-10 rounded-xl bg-brand-limeSoft border border-brand-limeBorder flex items-center justify-center text-brand-limeDark shrink-0 group-hover/item:bg-brand-limeDark group-hover/item:text-white transition-colors">
+                        <TrendingUp className="w-5 h-5" />
+                      </div>
+                      <div>
+                        <div className="font-bold text-slate-900 text-xs">Digital Marketing &amp; SEO</div>
+                        <div className="text-slate-500 text-[11px] leading-tight mt-0.5">Google SEO, Meta ads &amp; performance campaigns</div>
+                      </div>
+                    </Link>
 
                   </div>
                 </div>
 
-                {/* SERVICES LINKS */}
-                <Link
-                  to="/web-development"
-                  className={`hover:text-brand-teal transition-colors ${location.pathname === '/web-development' ? 'text-brand-teal font-bold' : ''}`}
-                >
-                  Web Development
-                </Link>
-                <Link
-                  to="/digital-marketing"
-                  className={`hover:text-brand-limeDark transition-colors ${location.pathname === '/digital-marketing' ? 'text-brand-limeDark font-bold' : ''}`}
-                >
-                  Digital Marketing
-                </Link>
                 <Link
                   to="/about"
                   className={`hover:text-brand-teal transition-colors ${location.pathname === '/about' ? 'text-brand-teal font-bold' : ''}`}
@@ -187,7 +192,7 @@ export default function Header() {
                     href="#contact"
                     className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-brand-teal hover:bg-brand-tealDark transition-all duration-200 shadow-button flex items-center gap-1.5"
                   >
-                    <span>Book Live Demo</span>
+                    <span>Book a Demo</span>
                     <Calendar className="w-3.5 h-3.5" />
                   </a>
                 ) : (
@@ -195,7 +200,7 @@ export default function Header() {
                     to="/contact"
                     className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-brand-teal hover:bg-brand-tealDark transition-all duration-200 shadow-button flex items-center gap-1.5"
                   >
-                    <span>Book Live Demo</span>
+                    <span>Book a Demo</span>
                     <Calendar className="w-3.5 h-3.5" />
                   </Link>
                 )}
